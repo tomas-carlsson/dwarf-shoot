@@ -2,8 +2,13 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Sky
+  - Mountains
+  - Forrest
+  - Foreground
   layers:
   - Default
   - TransparentFX
@@ -41,6 +46,27 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Sky
+    uniqueID: 1549347353
+    locked: 0
+  - name: MountainsBackground
+    uniqueID: 1857596291
+    locked: 0
+  - name: Mountains
+    uniqueID: 630050909
+    locked: 0
+  - name: Forest
+    uniqueID: 2680443645
+    locked: 0
+  - name: Ground
+    uniqueID: 156349145
+    locked: 0
+  - name: Player
+    uniqueID: 934386639
+    locked: 0
+  - name: Foreground
+    uniqueID: 439945005
+    locked: 0
   m_RenderingLayers:
   - Default
   - Light Layer 1
@@ -50,27 +76,4 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  m_MigratedRenderPipelines: []
